@@ -65,4 +65,4 @@ app.delete("/api/notes/:id", (req, res) => {
 });
 
 const PORT = 3001;
-app.listen(PORT, () => console.log("server running on podt : ", PORT));
+app.listen(PORT, () => console.log("server running on port : ", PORT));
