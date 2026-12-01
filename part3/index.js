@@ -64,5 +64,5 @@ app.delete("/api/notes/:id", (req, res) => {
   } else res.status(404).json({ error: "there is an error" });
 });
 
-const PORT = 3001;
+const PORT = process.env.PORT || 3001;
 app.listen(PORT, () => console.log("server running on port : ", PORT));
